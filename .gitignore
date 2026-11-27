@@ -1,0 +1,12 @@
+black-friday-deal-finder-01-kit/
+kit.tar.gz
+comp.json
+requirements.json
+leaderboard.json
+live.json
+deals-verified-2026-11-27.json
+out/
+.shots-tmp/
+tools/node_modules/
+transcripts.tar.gz
+muse-usage.jsonl
